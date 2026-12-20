@@ -778,3 +778,27 @@ ul {
     width: 100%;
   }
 }
+
+/* Profile photo */
+.profile-card {
+  text-align: left;
+}
+
+.profile-photo-wrap {
+  margin-bottom: 18px;
+}
+
+.profile-photo {
+  width: 132px;
+  height: 132px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: #e7efea;
+  display: block;
+}
+
+.hero-name {
+  display: block;
+  color: var(--ink);
+}

@@ -7,7 +7,7 @@ function Header() {
       <div className="container nav">
         <a className="brand" href="#sobre" aria-label="Ir para o início">
           <span className="brand-mark">NG</span>
-          <span className="brand-name">Natanael Guedes</span>
+          <span className="brand-name">{profile.name}</span>
         </a>
         <nav className="nav-links" aria-label="Principal">
           <a href="#sobre">Sobre</a>
@@ -27,7 +27,7 @@ function Hero() {
         <div className="hero-copy">
           <p className="eyebrow">Portfólio • React • E-commerce</p>
           <h1>
-            Interfaces React para lojas <span className="accent">VTEX</span> que vendem com qualidade.
+            {profile.name} — interfaces React para lojas <span className="accent">VTEX</span> que vendem com qualidade.
           </h1>
           <p className="hero-lead">{profile.summary}</p>
           <div className="hero-actions">
@@ -44,7 +44,17 @@ function Hero() {
         </div>
 
         <div className="hero-panel" aria-label="Destaques">
-          <div className="panel-card">
+          <div className="panel-card profile-card">
+            <div className="profile-photo-wrap">
+              <img
+                className="profile-photo"
+                src={profile.photo}
+                alt={profile.photoAlt}
+                width="160"
+                height="160"
+                loading="eager"
+              />
+            </div>
             <p className="panel-label">Perfil</p>
             <h2 className="panel-name">{profile.name}</h2>
             <p className="panel-role">{profile.role}</p>

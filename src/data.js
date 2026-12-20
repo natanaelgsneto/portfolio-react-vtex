@@ -1,11 +1,13 @@
 export const profile = {
   name: "Natanael Guedes",
-  role: "Front-end React | E-commerce VTEX | QA & Acessibilidade",
+  role: "Desenvolvedor Front-end",
   location: "João Pessoa, PB — Remoto / Presencial",
   email: "ngsneto@gmail.com",
   github: "https://github.com/Natanaelg",
   linkedin: "https://www.linkedin.com/in/natanaelg/",
   site: "https://natanaelgoficial.wixsite.com/index",
+  photo: "/foto.jpg",
+  photoAlt: "Foto de Natanael Guedes",
   summary:
     "Profissional de Tecnologia da Informação, formado em Sistemas para Internet (IFPB), com base em testes de software, acessibilidade web (WCAG/WAI/eMAG) e análise de dados. Em evolução para desenvolvimento front-end com React aplicado a e-commerce VTEX, unindo qualidade, UX e performance para entregar lojas rápidas, acessíveis e orientadas a conversão.",
   highlights: [
