@@ -1,6 +1,6 @@
 export const profile = {
   name: "Natanael Guedes",
-  role: "Desenvolvedor Front-end",
+  role: "Analista de Testes | QA | Acessibilidade Web",
   location: "João Pessoa, PB — Remoto / Presencial",
   email: "ngsneto@gmail.com",
   github: "https://github.com/Natanaelg",
@@ -8,8 +8,9 @@ export const profile = {
   site: "https://natanaelgoficial.wixsite.com/index",
   photo: "/foto.jpg",
   photoAlt: "Foto de Natanael Guedes",
+  tagline: "QA | Analista de Sistemas | UX | Acessibilidade Web (WCAG/WAI/eMAG) | Análise de Dados | Inteligência Artificial",
   summary:
-    "Profissional de Tecnologia da Informação, formado em Sistemas para Internet (IFPB), com base em testes de software, acessibilidade web (WCAG/WAI/eMAG) e análise de dados. Em evolução para desenvolvimento front-end com React aplicado a e-commerce VTEX, unindo qualidade, UX e performance para entregar lojas rápidas, acessíveis e orientadas a conversão.",
+    "Profissional de Tecnologia da Informação, formado em Sistemas para Internet (IFPB), com experiência em Análise de Testes, QA, Automação de Testes, Análise de Sistemas e Acessibilidade Web (WCAG/WAI/eMAG). Também atuo com UX e Inteligência Artificial, e estou em evolução para desenvolvimento front-end com React aplicado a e-commerce VTEX, unindo qualidade, performance e conversão.",
   highlights: [
     { label: "Foco", value: "React + VTEX IO / Store Framework" },
     { label: "Diferencial", value: "QA, WCAG e visão de produto" },
@@ -85,15 +86,15 @@ export const skillGroups = [
   },
   {
     title: "QA & Automação de Testes",
-    items: ["Testes manuais/usabilidade", "Cypress", "Robot Framework", "Selenium (IDE/WebDriver/Grid)", "Appium", "BDD / Gherkin", "Python", "Java"],
+    items: ["Analista de Testes", "QA", "Automação de Testes", "Testes manuais/usabilidade", "Cypress", "Playwright", "Robot Framework", "Selenium (IDE/WebDriver/Grid)", "Appium", "BDD / Gherkin", "Python", "Java"],
   },
   {
     title: "Acessibilidade & UX",
-    items: ["WCAG", "WAI-ARIA", "eMAG", "Avaliação de acessibilidade", "UX"],
+    items: ["Acessibilidade Web", "WCAG", "WAI-ARIA", "eMAG", "Avaliação de acessibilidade", "UX", "Analista de Sistemas"],
   },
   {
     title: "Dados & IA",
-    items: ["Análise e tratamento de dados", "Python", "SQL", "Power BI", "R", "Jupyter", "IA generativa / Prompting", "GitHub Copilot"],
+    items: ["Análise e tratamento de dados", "Python", "SQL", "Power BI", "R", "Jupyter", "Inteligência Artificial", "IA generativa / Prompting", "Agente de IA", "GitHub Copilot"],
   },
 ];
 
