@@ -2,7 +2,7 @@ export function SectionTitle({ eyebrow, title, lead }) {
   return (
     <div className="section-title">
       {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
-      <h2>{title}</h2>
+      {title ? <h2>{title}</h2> : null}
       {lead ? <p className="lead">{lead}</p> : null}
     </div>
   );

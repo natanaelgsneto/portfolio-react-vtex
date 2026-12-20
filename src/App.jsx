@@ -1,4 +1,4 @@
-import { profile, vtexSkills, projects, skillGroups, services } from "./data.js";
+import { profile, vtexSkills, projects, competencies, services, accessibility, titechgeoUrl } from "./data.js";
 import { SectionTitle, Tag } from "./components/Ui.jsx";
 
 function Header() {
@@ -12,7 +12,9 @@ function Header() {
         <nav className="nav-links" aria-label="Principal">
           <a href="#sobre">Sobre</a>
           <a href="#skills">Skills</a>
-          <a href="#projetos">Projetos</a>
+          <a href="#competencias">Competências</a>
+          <a href="#projetos">Artigos aprovados</a>
+          <a href="#acessibilidade">Acessibilidade</a>
           <a href="#contato" className="btn btn-small">Contato</a>
         </nav>
       </div>
@@ -30,7 +32,7 @@ function Hero() {
           <h1>{profile.name}</h1>
           <p className="hero-lead">{profile.summary}</p>
           <div className="hero-actions">
-            <a className="btn" href="#projetos">Ver projetos</a>
+            <a className="btn" href="#projetos">Ver artigos aprovados</a>
             <a className="btn btn-ghost" href={profile.github} target="_blank" rel="noreferrer">
               GitHub
             </a>
@@ -85,8 +87,8 @@ function VtexSection() {
       <div className="container">
         <SectionTitle
           eyebrow="Skills"
-          title="O que eu entrego para e-commerce"
-          lead="Combino desenvolvimento front-end com mentalidade de qualidade para evoluir lojas VTEX com segurança, performance e acessibilidade."
+          title="Ferramentas"
+          lead="Stack de teste, dados, acessibilidade e interface."
         />
         <div className="cards-grid">
           {vtexSkills.map((skill) => (
@@ -104,18 +106,17 @@ function VtexSection() {
 
         <div className="vtex-map">
           <div className="vtex-map-copy">
-            <p className="eyebrow">Como eu penso em VTEX</p>
-            <h3>React que encaixa no ecossistema da loja</h3>
+            <p className="eyebrow">Análise de dados</p>
+            <h3>Da informação à decisão</h3>
             <p>
-              Em VTEX IO, componentes React viram blocos e apps que convivem com o Store Framework.
-              Meu foco é criar peças claras, reutilizáveis e fáceis de operar pelo time.
+              Organizo e analiso dados para identificar padrões, entender problemas e apoiar decisões com evidências.
             </p>
           </div>
-          <ul className="vtex-map-list" aria-label="Mapeamento de skills para VTEX">
-            <li><span className="map-key">Componente React</span><span className="map-val">Custom block / app VTEX IO</span></li>
-            <li><span className="map-key">Props + estado</span><span className="map-val">Configuração via Site Editor / schema</span></li>
-            <li><span className="map-key">CSS responsivo</span><span className="map-val">Storefront consistente mobile/desktop</span></li>
-            <li><span className="map-key">QA + WCAG</span><span className="map-val">Menos regressão no checkout e na vitrine</span></li>
+          <ul className="vtex-map-list" aria-label="Etapas da análise de dados">
+            <li><span className="map-key">Análise descritiva</span><span className="map-val">O que aconteceu?</span></li>
+            <li><span className="map-key">Análise diagnóstica</span><span className="map-val">Por que aconteceu?</span></li>
+            <li><span className="map-key">Análise preditiva</span><span className="map-val">O que pode acontecer?</span></li>
+            <li><span className="map-key">Análise prescritiva</span><span className="map-val">Que ação pode ser tomada?</span></li>
           </ul>
         </div>
       </div>
@@ -128,9 +129,9 @@ function Projects() {
     <section className="section section-alt" id="projetos">
       <div className="container">
         <SectionTitle
-          eyebrow="Projetos"
-          title="Trabalhos e estudos selecionados"
-          lead="Projetos que conectam front-end, e-commerce, acessibilidade e qualidade de software."
+          eyebrow="Publicações"
+          title="Artigos aprovados"
+          lead="Pesquisas e trabalhos aprovados sobre acessibilidade digital e qualidade."
         />
         <div className="projects-grid">
           {projects.map((project) => (
@@ -158,25 +159,25 @@ function Projects() {
   );
 }
 
-function Skills() {
+function Competencies() {
   return (
-    <section className="section" id="habilidades">
+    <section className="section" id="competencias">
       <div className="container split">
         <div>
           <SectionTitle
-            eyebrow="Habilidades"
-            title="Tecnologias e competências"
-            lead="Base técnica que combina front-end, e-commerce VTEX, qualidade de software e acessibilidade."
+            eyebrow="Competências"
+            title="O que eu entrego"
+            lead="Resultados em QA, sistemas, acessibilidade e dados."
           />
           <div className="skills-groups">
-            {skillGroups.map((group) => (
+            {competencies.map((group) => (
               <article className="card skill-group" key={group.title}>
                 <h3>{group.title}</h3>
-                <div className="tags">
+                <ul className="competency-list">
                   {group.items.map((item) => (
-                    <Tag key={item}>{item}</Tag>
+                    <li key={item}>{item}</li>
                   ))}
-                </div>
+                </ul>
               </article>
             ))}
           </div>
@@ -184,8 +185,12 @@ function Skills() {
 
         <div>
           <div className="services-card">
-            <p className="eyebrow">Como posso ajudar</p>
-            <h3>Serviços para times de e-commerce</h3>
+            <p className="eyebrow">Como podemos ajudar?</p>
+            <h3>Titechgeo | Tecnologia, Geoprocessamento e Acessibilidade Digital</h3>
+            <p className="services-intro">
+              Oferecemos soluções tecnológicas, análises de dados e serviços especializados para pessoas, estudantes e organizações.
+            </p>
+            <p className="services-label"><strong>Nossos serviços:</strong></p>
             <ul className="check-list">
               {services.map((service) => (
                 <li key={service}>
@@ -194,13 +199,51 @@ function Skills() {
                 </li>
               ))}
             </ul>
-            <div className="services-note">
-              <p>
-                <strong>Stack principal:</strong> React, JavaScript, HTML/CSS, VTEX IO (Store Framework),
-                Git, Cypress e acessibilidade WCAG.
-              </p>
-            </div>
+            <p className="services-cta-copy"><strong>Conheça nossos serviços e soluções!</strong></p>
+            <a className="project-link" href={titechgeoUrl} target="_blank" rel="noreferrer">
+              Conhecer a Titechgeo <span aria-hidden="true">→</span>
+            </a>
           </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function AccessibilitySection() {
+  return (
+    <section className="section section-alt" id="acessibilidade">
+      <div className="container">
+        <SectionTitle
+          eyebrow="Acessibilidade"
+          title={accessibility.title}
+          lead={accessibility.lead}
+        />
+        <div className="cards-grid">
+          <article className="card">
+            <h3>Diretrizes e padrões</h3>
+            <p>Aplicação de WCAG, WAI-ARIA e eMAG na avaliação de interfaces digitais.</p>
+          </article>
+          <article className="card">
+            <h3>Usabilidade inclusiva</h3>
+            <p>Identificação de barreiras que dificultam a navegação e o uso por diferentes pessoas.</p>
+          </article>
+          <article className="card">
+            <h3>Acessibilidade integrada ao QA</h3>
+            <p>Inclusão de critérios de acessibilidade em testes funcionais e de usabilidade.</p>
+          </article>
+        </div>
+        <div className="tags mt-6">
+          {accessibility.tags.map((tag) => (
+            <Tag key={tag}>{tag}</Tag>
+          ))}
+        </div>
+        <div className="contact-actions mt-6">
+          {accessibility.links.map((link) => (
+            <a className="btn btn-ghost" href={link.url} target="_blank" rel="noreferrer" key={link.label}>
+              {link.label}
+            </a>
+          ))}
         </div>
       </div>
     </section>
@@ -213,9 +256,9 @@ function Contact() {
       <div className="container contact-card">
         <div>
           <p className="eyebrow">Contato</p>
-          <h2>Vamos construir uma loja melhor?</h2>
+          <h2>Entre em contato comigo</h2>
           <p className="lead">
-            Aberto a oportunidades em QA, acessibilidade e e-commerce.
+            Disponível para vagas de Analista de Testes/QA, Analista de Sistemas e Analista de Dados, além de consultoria em testes de software, dados, Inteligência Artificial, UX, acessibilidade e ensino de ferramentas — remoto ou presencial em João Pessoa.
           </p>
         </div>
         <div className="contact-actions">
@@ -254,7 +297,8 @@ export default function App() {
         <Hero />
         <VtexSection />
         <Projects />
-        <Skills />
+        <Competencies />
+        <AccessibilitySection />
         <Contact />
       </main>
       <Footer />

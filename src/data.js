@@ -1,105 +1,153 @@
 export const profile = {
-  name: "Natanael Guedes",
-  role: "",
+  name: "Natanael Guedes da Silva Neto",
+  role: "Analista de Sistemas | QA & Automação de Testes | Acessibilidade Web",
   location: "João Pessoa, PB — Remoto / Presencial",
   email: "ngsneto@gmail.com",
   github: "https://github.com/Natanaelg",
   linkedin: "https://www.linkedin.com/in/natanaelg/",
   site: "https://natanaelgoficial.wixsite.com/index",
   photo: "/foto.jpg",
-  photoAlt: "Foto de Natanael Guedes",
+  photoAlt: "Foto de Natanael Guedes da Silva Neto",
   summary:
     "Profissional de Tecnologia da Informação, formado em Sistemas para Internet (IFPB), com base em testes de software, acessibilidade web (WCAG/WAI/eMAG) e análise de dados.",
   highlights: [
-    { label: "Diferencial", value: "QA, WCAG e visão de produto" },
+    { label: "Diferencial", value: "Análise de dados, QA, Acessibilidade Digital e Inteligência Artificial" },
     { label: "Formação", value: "Sistemas para Internet (IFPB)" },
   ],
 };
 
 export const vtexSkills = [
   {
-    title: "Storefront com React",
-    description:
-      "Componentes reutiliz?veis, props, estado, composi??o e boas pr?ticas para interfaces de loja perform?ticas e f?ceis de manter.",
-    tags: ["React", "Hooks", "Componentiza??o", "Vite"],
+    title: "QA e automação",
+    description: "Testes manuais, de usabilidade e automação de interface, mobile e fluxos críticos.",
+    tags: ["Cypress", "Playwright", "Robot Framework", "Selenium", "Appium", "BDD / Gherkin", "Python", "Java"],
   },
   {
-    title: "VTEX IO / Store Framework",
-    description:
-      "Estrutura de temas, blocos, interfaces, site editor e custom apps para evoluir a experi?ncia da loja sem perder governan?a.",
-    tags: ["VTEX IO", "Store Theme", "Site Editor", "JSONC"],
+    title: "Dados e IA",
+    description: "Análise, tratamento e leitura de dados, com apoio de IA no dia a dia.",
+    tags: ["Python", "SQL", "Power BI", "R", "Jupyter Notebook", "IA generativa / Prompting", "Agente de IA", "GitHub Copilot"],
   },
   {
-    title: "E-commerce & Convers?o",
-    description:
-      "Aten??o aos pontos que impactam venda: vitrine, PDP, busca, minicart, checkout, SEO, performance e consist?ncia visual.",
-    tags: ["PDP", "PLP", "Checkout", "SEO"],
+    title: "Acessibilidade e UX",
+    description: "Critérios e referências para avaliar interface e experiência de uso.",
+    tags: ["WCAG", "WAI-ARIA", "eMAG", "W3C WAI", "WAVE", "UX"],
   },
   {
-    title: "Qualidade & Acessibilidade",
-    description:
-      "Testes funcionais, valida??o de fluxos cr?ticos e crit?rios WCAG para garantir que a loja funcione para todo mundo.",
-    tags: ["WCAG", "Testes", "Cypress", "UX"],
+    title: "Front-end e VTEX",
+    description: "Interfaces em React pensadas para a loja e para o Store Framework.",
+    tags: ["React", "CSS", "VTEX IO", "Store Framework"],
   },
 ];
 
 export const projects = [
   {
-    name: "Storefront VTEX (conceito)",
-    type: "Projeto front-end",
+    name: "Acessibilidade em AVAs dos Institutos Federais",
+    type: "Pesquisa acadêmica",
     description:
-      "Landing e vitrine de e-commerce em React com componentes de destaque, card de produto, benef?cios e CTA, pensada para migra??o para VTEX IO/Store Framework.",
-    stack: ["React", "CSS", "Componentiza??o", "VTEX IO"],
+      "Avaliação de ambientes virtuais de ensino com base em WCAG, WAI-ARIA e eMAG.",
+    stack: ["WCAG", "WAI-ARIA", "eMAG"],
     link: "https://github.com/Natanaelg",
     cta: "Ver GitHub",
   },
   {
-    name: "Laborat?rio de Acessibilidade Web",
-    type: "Qualidade / WCAG",
+    name: "Pesquisa e reconhecimento",
+    type: "Premiação no CONNEPI 2016",
     description:
-      "Roteiro pr?tico comparando site inacess?vel com refer?ncia W3C WAI, com an?lise WAVE e material de apoio. Base forte para QA de lojas VTEX.",
-    stack: ["WCAG", "UX", "Acessibilidade", "Documenta??o"],
+      "1º lugar (2017) com trabalho de questionário e avaliação das normas WCAG para AVAs dos IFPs.",
+    stack: ["Pesquisa", "WCAG", "IFPB"],
     link: "https://github.com/Natanaelg",
     cta: "Ver projeto",
   },
   {
-    name: "Automa??o de Testes",
-    type: "QA",
+    name: "Acessibilidade em dispositivos móveis: uma análise sob a perspectiva das pesquisas em interação humano computador no Brasil / Accessibility on mobile devices: an analysis from the perspective of human computer Interaction researches in Brazil",
+    type: "Brazilian journals",
     description:
-      "Cen?rios BDD em Gherkin e automa??o com Cypress, Robot Framework e Selenium, cobrindo fluxos de sucesso e falha ? aplic?vel a checkout e cadastro.",
-    stack: ["Cypress", "Robot Framework", "Selenium", "Gherkin"],
-    link: "https://natanaelgoficial.wixsite.com/index/testedesoftware",
-    cta: "Ver testes",
+      "Revisão sistemática de estudos publicados entre 2012 e 2020.",
+    stack: ["Acessibilidade", "W3C", "Dispositivos móveis", "WCAG"],
+    link: "https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/view/27568",
+    cta: "Ler artigo",
   },
 ];
 
-export const skillGroups = [
+export const competencies = [
   {
-    title: "Front-end",
-    items: ["React", "JavaScript (ES6+)", "HTML5", "CSS3", "Responsividade", "Vite", "Git / GitHub"],
+    title: "Qualidade de software",
+    items: [
+      "Elaborar cenários e casos de teste",
+      "Executar testes manuais e de usabilidade",
+      "Automatizar fluxos de sucesso e de falha",
+      "Homologar sistemas",
+    ],
   },
   {
-    title: "VTEX & E-commerce",
-    items: ["VTEX IO", "Store Framework", "Store Theme", "Site Editor", "PDP / PLP / Minicart / Checkout", "SEO para e-commerce"],
+    title: "Análise de sistemas",
+    items: [
+      "Levantar requisitos",
+      "Transformar requisito em critério de aceite",
+      "Acompanhar a entrega até a homologação",
+    ],
   },
   {
-    title: "QA & Automa??o de Testes",
-    items: ["Testes manuais/usabilidade", "Cypress", "Robot Framework", "Selenium (IDE/WebDriver/Grid)", "Appium", "BDD / Gherkin", "Python", "Java"],
+    title: "Acessibilidade",
+    items: [
+      "Avaliar páginas com WCAG, WAI-ARIA e eMAG",
+      "Validar fluxos para que a interface funcione para todo mundo",
+      "Unir acessibilidade, UX e qualidade de software",
+    ],
   },
   {
-    title: "Acessibilidade & UX",
-    items: ["WCAG", "WAI-ARIA", "eMAG", "Avalia??o de acessibilidade", "UX"],
-  },
-  {
-    title: "Dados & IA",
-    items: ["An?lise e tratamento de dados", "Python", "SQL", "Power BI", "R", "Jupyter", "IA generativa / Prompting", "GitHub Copilot"],
+    title: "Dados",
+    items: [
+      "Analisar e tratar bases",
+      "Conduzir análise descritiva, diagnóstica, preditiva e prescritiva",
+      "Apoiar decisão com visualização e IA",
+    ],
   },
 ];
 
 export const services = [
-  "Implementa??o de componentes React para storefront",
-  "Ajustes e evolu??o de tema VTEX IO / Store Framework",
-  "Melhorias de acessibilidade (WCAG) em e-commerce",
-  "Testes funcionais e automa??o de fluxos cr?ticos",
-  "An?lise de UX e pontos de fric??o na jornada de compra",
+  "Análise Descritiva (quantitativa e qualitativa)",
+  "Análise Diagnóstica",
+  "Análise Preditiva",
+  "Análise Prescritiva",
+  "Análises Geoespaciais (mapas interativos)",
+  "Avaliação de acessibilidade web (WCAG/WAI-ARIA/eMAG)",
+  "Design de interfaces e UX",
+  "Testes de software e automação",
+  "Formatação de trabalhos acadêmicos (ABNT)",
+  "Formatação e instalação de computadores e notebooks",
 ];
+
+export const titechgeoUrl = "https://titechgeo.wixsite.com/titechgeoficial";
+
+export const accessibility = {
+  title: "Acessibilidade digital",
+  lead: "Avaliação de interfaces com foco em uso claro, inclusivo e consistente.",
+  points: [
+    {
+      title: "Especialista em acessibilidade digital",
+      description: "Atuação em acessibilidade web com foco em WCAG, WAI-ARIA e eMAG.",
+    },
+    {
+      title: "Pesquisa em AVA dos Institutos Federais",
+      description: "Pesquisou acessibilidade em ambientes virtuais de aprendizagem dos Institutos Federais.",
+    },
+    {
+      title: "1º lugar em avaliação WCAG (2017)",
+      description: "Trabalho sobre aplicação de questionário e avaliação das normas WCAG para especificar acessibilidade em ambientes virtuais de ensino dos Institutos Federais.",
+    },
+    {
+      title: "Laboratório de Acessibilidade Web",
+      description: "Roteiro que compara um site inacessível com a referência W3C WAI e usa análise WAVE.",
+    },
+    {
+      title: "Acessibilidade + UX + QA",
+      description: "Conecta critérios WCAG, testes de usabilidade e qualidade de software para entregar experiências digitais inclusivas.",
+    },
+  ],
+  tags: ["WCAG", "WAI-ARIA", "eMAG", "W3C WAI", "WAVE", "UX"],
+  links: [
+    { label: "Site do autor", url: "https://natanaelgoficial.wixsite.com/index" },
+    { label: "Titechgeo", url: titechgeoUrl },
+  ],
+};
