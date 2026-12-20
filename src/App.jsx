@@ -55,7 +55,6 @@ function Hero() {
                 loading="eager"
               />
             </div>
-            <p className="profile-tagline">{profile.tagline}</p>
             <p className="panel-label">Perfil</p>
             <h2 className="panel-name">{profile.name}</h2>
             <p className="panel-role">{profile.role}</p>
@@ -168,6 +167,7 @@ function Skills() {
           <SectionTitle
             eyebrow="Habilidades"
             title="Tecnologias e competências"
+            lead="Base técnica que combina front-end, e-commerce VTEX, qualidade de software e acessibilidade."
           />
           <div className="skills-groups">
             {skillGroups.map((group) => (

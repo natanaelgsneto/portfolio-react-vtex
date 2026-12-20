@@ -802,11 +802,3 @@ ul {
   display: block;
   color: var(--ink);
 }
-
-.profile-tagline {
-  margin: 0 0 14px;
-  font-size: 0.8rem;
-  line-height: 1.7;
-  color: var(--muted);
-  font-weight: 600;
-}
