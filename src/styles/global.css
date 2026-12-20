@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #f6f7f4;
   --bg-alt: #eef1ec;
   --surface: #ffffff;
@@ -801,4 +801,23 @@ ul {
 .hero-name {
   display: block;
   color: var(--ink);
+}
+
+.profile-tagline {
+  margin: 6px 0 10px;
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.hero-theme {
+  width: min(100%, 620px);
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  margin-bottom: 20px;
+  background: #eef5f1;
+  box-shadow: 0 8px 24px rgba(24, 33, 28, 0.06);
 }

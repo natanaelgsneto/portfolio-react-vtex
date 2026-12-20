@@ -25,10 +25,9 @@ function Hero() {
     <section className="hero" id="sobre">
       <div className="container hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow">Portfólio • React • E-commerce</p>
-          <h1>
-            {profile.name} — interfaces React para lojas <span className="accent">VTEX</span> que vendem com qualidade.
-          </h1>
+          <img className="hero-theme" src="/theme-hero.svg" alt="" aria-hidden="true" width="960" height="320" />
+          <p className="eyebrow">Portfólio</p>
+          <h1>{profile.name}</h1>
           <p className="hero-lead">{profile.summary}</p>
           <div className="hero-actions">
             <a className="btn" href="#projetos">Ver projetos</a>
@@ -57,7 +56,7 @@ function Hero() {
             </div>
             <p className="panel-label">Perfil</p>
             <h2 className="panel-name">{profile.name}</h2>
-            <p className="panel-role">{profile.role}</p>
+            <p className="profile-tagline">QA | Analista de Sistemas | UX | Acessibilidade Web (WCAG/WAI/eMAG) | Análise de Dados | Inteligência Artificial</p>
             <div className="highlights">
               {profile.highlights.map((item) => (
                 <div className="highlight" key={item.label}>
@@ -216,8 +215,7 @@ function Contact() {
           <p className="eyebrow">Contato</p>
           <h2>Vamos construir uma loja melhor?</h2>
           <p className="lead">
-            Aberto a oportunidades como desenvolvedor front-end React/VTEX júnior ou
-            QA com atuação em e-commerce.
+            Aberto a oportunidades em QA, acessibilidade e e-commerce.
           </p>
         </div>
         <div className="contact-actions">
@@ -242,7 +240,7 @@ function Footer() {
     <footer className="site-footer">
       <div className="container footer-inner">
         <p>© {new Date().getFullYear()} {profile.name}. Feito com React.</p>
-        <p className="footer-note">Foco em React, VTEX, qualidade e acessibilidade.</p>
+        <p className="footer-note">Qualidade, acessibilidade e experiência digital.</p>
       </div>
     </footer>
   );
