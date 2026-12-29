@@ -1,5 +1,7 @@
 # Portfólio React + VTEX
 
+Portfólio publicado: [natanael-guedes.vercel.app](https://natanael-guedes.vercel.app/)
+
 Portfólio profissional de Natanael Guedes, focado em **Front-end React** para e-commerce **VTEX** (IO / Store Framework), com base em QA e acessibilidade (WCAG).
 
 ## Rodar localmente
