@@ -1,4 +1,4 @@
-import { profile, vtexSkills, projects, competencies, services, accessibility, titechgeoUrl } from "./data.js";
+import { profile, vtexSkills, projects, courses, competencies, services, accessibility, titechgeoUrl } from "./data.js";
 import { SectionTitle, Tag } from "./components/Ui.jsx";
 
 function Header() {
@@ -12,6 +12,7 @@ function Header() {
         <nav className="nav-links" aria-label="Principal">
           <a href="#sobre">Sobre</a>
           <a href="#skills">Skills</a>
+          <a href="#cursos">Cursos</a>
           <a href="#competencias">Competências</a>
           <a href="#projetos">Artigos aprovados</a>
           <a href="#acessibilidade">Acessibilidade</a>
@@ -159,6 +160,37 @@ function Projects() {
   );
 }
 
+function Courses() {
+  const categories = [...new Set(courses.map((course) => course.category))];
+
+  return (
+    <section className="section" id="cursos">
+      <div className="container">
+        <SectionTitle
+          eyebrow="Formação contínua"
+          title="Cursos e certificações"
+          lead="Cursos, certificações e eventos de formação compartilhados no LinkedIn."
+        />
+        {categories.map((category) => (
+          <div className="course-group" key={category}>
+            <h3 className="course-group-title">{category}</h3>
+            <div className="course-grid">
+              {courses.filter((course) => course.category === category).map((course) => (
+                <article className="card course-card" key={`${course.title}-${course.issuer}`}>
+                  <h4>{course.title}</h4>
+                  <p>{course.issuer}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
+        <a className="project-link course-profile-link" href={profile.linkedin} target="_blank" rel="noreferrer">
+          Ver perfil e credenciais no LinkedIn <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  );
+}
 function Competencies() {
   return (
     <section className="section" id="competencias">
@@ -297,6 +329,7 @@ export default function App() {
         <Hero />
         <VtexSection />
         <Projects />
+        <Courses />
         <Competencies />
         <AccessibilitySection />
         <Contact />

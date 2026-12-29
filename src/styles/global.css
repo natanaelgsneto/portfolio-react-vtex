@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg: #f6f7f4;
   --bg-alt: #eef1ec;
   --surface: #ffffff;
@@ -505,6 +505,41 @@ ul {
   text-underline-offset: 3px;
 }
 
+.course-card {
+  padding: 20px;
+}
+
+.course-card h4 {
+  font-size: 0.98rem;
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+
+.course-card p {
+  color: var(--muted);
+  font-size: 0.86rem;
+  margin-bottom: 0;
+}
+
+.course-group + .course-group {
+  margin-top: 36px;
+}
+
+.course-group-title {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.course-profile-link {
+  margin-top: 28px;
+}
+
 /* Experience / split */
 .split {
   display: grid;
@@ -755,6 +790,9 @@ ul {
     flex-direction: column;
     align-items: flex-start;
   }
+  .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .skills-groups {
     grid-template-columns: 1fr;
   }
@@ -794,6 +832,9 @@ ul {
     padding: 52px 0;
   }
   .cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .course-grid {
     grid-template-columns: 1fr;
   }
   .vtex-map-list li {
